@@ -53,9 +53,10 @@ The assessment progressed through four milestones:
 
 ## 📁 Repository Contents
 
-
-Mediroza_Pentest_Report_AsmitaDevkar.pdf   # Full penetration testing report
-README.md                                   # This file
+```
+├── Mediroza_Pentest_Report_AsmitaDevkar.pdf   # Full penetration testing report
+└── README.md                                   # This file
+```
 
 
 ## ⚠️ Disclaimer
